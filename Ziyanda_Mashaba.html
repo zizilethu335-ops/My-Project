@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All about Golf</title>
+</head>
+<style>
+    h1{text-align: center; font-size: 48px; font-weight: bolder; background: linear-gradient(to bottom, rgb(230, 167, 167), rgb(83, 73, 73));}
+    h2{text-align: center;font-size: 24px; font-weight: bold; background:linear-gradient(to bottom, rgb(230, 167, 167), rgb(82, 70, 70)) ;}
+    body{ background: rgb(0, 0, 0); text-align: center;}
+    img{max-width: 100%;}
+.women{display:block; margin: 0 auto; max-width: 600px; background-color: bisque; padding: 20px; border-radius: 4px; }
+.hole{display: block; margin: 0 auto; font-size: small; }
+.hole:hover{background: rgb(116, 76, 116); color: aquamarine;}
+.win:hover{background:rgb(82, 70, 70)}
+img{width: 200px; height:150px; border-radius: 6px;}
+.beauty{max-width: 300px; padding: 50px; display:grid; grid-template-columns: 1fr 1fr; grid-gap:20px ;margin: 0 auto}
+.beauty img:hover{transform: scale(1.5); rotate:45deg}
+.ball{margin: 20px; }
+.ball:hover{opacity: 0.5; transition: opacity 150ms ease-in-out; transform: scale(1.5);}
+.black{background: rgb(82, 49, 49); color: azure;}
+</style>
+<body>
+
+    <button class="win">Theme</button>
+    <div class="women">
+    <h1>Par Excellence: The Allure of Golf</h1>
+    <h2>A Sport of Precision, Patience, and Personal Growth</h2>
+
+<div class="ball">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDT6U-Fwg7oU0WnEQUTT3WwjxAIg8R49dYQg&s" alt="">
+</div>
+<div class="beauty">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoiAnMW2Ag3sABpGSlD0OP8mLRZ7TleBrqQojahqSSsw&s" alt="">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzAmaBMww9soi3HNpCdi_SZ787gLcdFHbp1w&s" alt="">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwJb1QBDxXFro3Kpd-VoCWhsQWQxpbVqUaz4jzzqFaKg&s" alt="">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5v87D7flXJf8r3R7JjhFiY84SG5ZH6uB43A&s" alt="">
+    </div>
+    <p>Golf, a cross-country game in which a player strikes a small ball with various clubs from a series of starting points (teeing grounds) into a series of holes on a course. The player who holes the ball in the fewest strokes wins. The origins of the game are difficult to ascertain, although evidence now suggests that early forms of golf were played in the Netherlands first and then in Scotland.</p>
+    <a href="https://www.britannica.com/sports/golf"> Get to know more about Golf👈</a>
+    <button class="hole">Link Courses</button>
+    </div>
+<script>
+function changeColor(){
+let body= document.querySelector("body")
+body.classList.toggle("black")}
+
+    let colorButton = document.querySelector(".win");
+   colorButton.addEventListener("click", changeColor)
+
+function Golf() {
+    let firstName = prompt("What is your first name?");
+    if (!firstName) return;
+
+    let day = prompt("How has your day been, " + firstName + "?");
+    if (!day) return;
+
+    if (day.toLowerCase() === "good") {
+        let answer = prompt(
+            "That's great, " + firstName +
+            "! Would you like to participate in the charity golf event this Saturday?"
+        );
+
+        if (answer && answer.toLowerCase() === "yes") {
+            alert("Great, " + firstName + "! See you at Durban Country Club at 8am 👊");
+        } else {
+            alert("Goodbye, " + firstName + ". Enjoy your weekend!");
+        }
+    } else {
+        alert(
+            "Sorry to hear that, " + firstName +
+            ". Hopefully you'll feel better soon 🤗 Goodbye."
+        );
+    }
+}
+let holeButton = document.querySelector(".hole");
+holeButton.addEventListener("click", Golf);
+</script>
+<footer> Coded by Ziyanda Lethuthando Mashaba 👩🏻‍🎓</footer>
+    
+</body>
+</html>
